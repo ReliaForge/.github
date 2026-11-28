@@ -2,9 +2,13 @@
 
 Self-hosted console for Proxmox VE, Kubernetes, Argo CD, Prometheus/Loki/Alertmanager, and custom Python ops scripts. Runs in a single FastAPI process behind your reverse proxy.
 
+``bash
+docker pull ghcr.io/reliaforge/reliaforge:latest
+``
+
 - **Website**: [reliaforge.dev](https://reliaforge.dev/)
 - **Interactive demo**: [demo.reliaforge.dev](https://demo.reliaforge.dev/)
-- **Docs**: [docs.reliaforge.dev](https://docs.reliaforge.dev/) · [中文文档](https://docs.reliaforge.dev/zh/)
+- **Docs**: [docs.reliaforge.dev](https://docs.reliaforge.dev/) · [中文文档](https://docs.reliaforge.dev/zh/) · [compose.yaml](https://github.com/ReliaForge/reliaforge-plugins/blob/main/deploy/compose.yaml)
 
 | Repository | Scope |
 | --- | --- |
